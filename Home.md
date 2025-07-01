@@ -11,6 +11,8 @@ To begin using the **Snap-10x-Flex** pipeline, follow the instructions below to 
 
 ### Tutorial and Documentation
 
-For best practices and detailed guidelines on effectively using the **Snap-10x-Flex** pipeline, please review the [Tutorial and documentation for the snap pipeline](https://github.com/stjude-dnb-binfcore/trainings/blob/main/courses/sc-rna-seq-snap-repo/tutorial/snap-tutorial-docs).  Note: while this tutorial covers the best practices for running a pipeline in general, there may be differences in the exact methods used to run the flex pipeline.
+For best practices and detailed guidelines on effectively using the **Snap-10x-Flex** pipeline, please review the [Tutorial and documentation for the snap pipeline](https://github.com/stjude-dnb-binfcore/trainings/blob/main/courses/sc-rna-seq-snap-repo/tutorial/snap-tutorial-docs).   
+
+Note: While the tutorial outlines general best practices for running the pipeline, there may be differences in the specific procedures used for the Flex version. Please refer to any version-specific documentation when available.
 
 
